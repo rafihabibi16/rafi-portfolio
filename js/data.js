@@ -13,12 +13,12 @@ window.portfolioData = {
     location: 'Jakarta Timur, Indonesia',
     email: 'rafihabibie16@gmail.com',
     openToInternship: true,
-    tagline: 'Saya mengeksplorasi machine learning, data, dan pengembangan perangkat lunak untuk menciptakan solusi yang praktis dan bermanfaat.',
+    tagline: 'Exploring intelligent systems through mechatronics, embedded technology, artificial intelligence, and data-driven solutions.',
     bio: [
-      'Saya adalah Rafi Ahmad Habibi, mahasiswa S1 Mekatronika dan Kecerdasan Buatan di Universitas Pendidikan Indonesia.',
-      'Saya tertarik pada Artificial Intelligence, Machine Learning, Data Science, dan Data Analytics. Saya senang mempelajari hal baru, berpikir analitis, serta membangun solusi berbasis teknologi lewat proyek akademik.',
-      'Melalui magang, saya ingin meningkatkan keterampilan teknis dan profesional, mendapatkan pengalaman kerja nyata, dan berkontribusi menyelesaikan permasalahan di lingkungan industri.'
-    ],
+'Saya adalah mahasiswa S1 Mekatronika dan Kecerdasan Buatan di Universitas Pendidikan Indonesia dengan ketertarikan pada pengembangan sistem cerdas, teknologi embedded, dan analisis data.',
+'Saya memiliki pengalaman proyek akademik dalam pengembangan prototipe IoT berbasis ESP32, integrasi sensor dan aktuator, pemrograman PLC dasar, machine learning, serta data analytics menggunakan Python. Saya juga terbiasa bekerja dalam tim, menganalisis kebutuhan proyek, dan menyusun dokumentasi teknis.',
+'Saya terbuka untuk kesempatan magang di bidang Mechatronics Engineering, Robotics, Embedded Systems, IoT, Industrial Automation, Artificial Intelligence, Machine Learning, maupun Data Analytics. Saya ingin terus mengembangkan kemampuan teknis sekaligus berkontribusi dalam membangun solusi teknologi yang praktis dan bermanfaat.'
+],
     photo: 'assets/images/rafi-profile.webp', // Ganti path jika ingin memakai foto lain
     cvFile: 'assets/cv/CV_Rafi_Ahmad_Habibi_Data Scientist.pdf', // Contoh: 'assets/cv/rafi-ahmad-habibi-cv.pdf'
     socialLinks: {
@@ -28,32 +28,119 @@ window.portfolioData = {
   },
 
   skillCategories: [
-    {
-      title: 'Programming', icon: '</>',
-      description: 'Bahasa pemrograman untuk pengolahan data dan pengembangan aplikasi.',
-      skills: ['Python', 'C++']
-    },
-    {
-      title: 'Machine Learning & Vision', icon: '✳',
-      description: 'Pemodelan data dan pemrosesan informasi visual.',
-      skills: ['Machine Learning', 'Computer Vision', 'Image Processing', 'OpenCV']
-    },
-    {
-      title: 'Data & Analytics', icon: '▥',
-      description: 'Menyiapkan dan menganalisis data untuk mendapatkan insight.',
-      skills: ['Data Analysis', 'Data Preprocessing']
-    },
-    {
-      title: 'Project & System Analysis', icon: '⌘',
-      description: 'Koordinasi pekerjaan tim dan analisis kebutuhan dalam proyek kolaborasi industri.',
-      skills: ['Requirement Gathering', 'System Planning', 'Stakeholder Communication', 'Project Coordination']
-    },
-    {
-      title: 'Professional Skills', icon: '↗',
-      description: 'Kebiasaan kerja yang terus saya kembangkan.',
-      skills: ['Problem Solving', 'Analytical Thinking']
-    }
-  ],
+  {
+    title: 'Programming',
+    icon: '</>',
+    description: 'Bahasa pemrograman untuk pengolahan data, pengembangan aplikasi, dan implementasi sistem.',
+    skills: [
+      'Python',
+      'C++',
+      'C',
+      'Java',
+      'SQL',
+      'Object-Oriented Programming',
+      'Git & GitHub'
+    ]
+  },
+  {
+    title: 'Machine Learning & Vision',
+    icon: '✳',
+    description: 'Pemodelan data, klasifikasi, clustering, dan pemrosesan informasi visual.',
+    skills: [
+      'Machine Learning',
+      'Computer Vision Fundamentals',
+      'Image Processing Fundamentals',
+      'OpenCV Fundamentals',
+      'Scikit-learn',
+      'Random Forest',
+      'Decision Tree',
+      'K-Means Clustering',
+      'Model Evaluation',
+      'Feature Engineering'
+    ]
+  },
+  {
+    title: 'Data & Analytics',
+    icon: '▥',
+    description: 'Menyiapkan, mengolah, menganalisis, dan memvisualisasikan data untuk mendapatkan insight.',
+    skills: [
+      'Data Analysis',
+      'Exploratory Data Analysis (EDA)',
+      'Data Preprocessing',
+      'Data Cleaning & Validation',
+      'Data Visualization',
+      'Pandas',
+      'NumPy',
+      'PostgreSQL',
+      'Microsoft Excel',
+      'Streamlit',
+      'Plotly',
+      'Dashboard Development',
+      'RFM Analysis'
+    ]
+  },
+  {
+    title: 'IoT & Embedded Systems',
+    icon: '⌁',
+    description: 'Pengembangan prototipe berbasis mikrokontroler, sensor, aktuator, dan komunikasi IoT.',
+    skills: [
+      'ESP32',
+      'Arduino',
+      'IoT Prototyping',
+      'Sensor & Actuator Integration',
+      'Relay & Pump Control',
+      'Motor Control Fundamentals',
+      'MQTT',
+      'HTTP Fundamentals',
+      'Firebase Realtime Database',
+      'Arduino Cloud',
+      'UART',
+      'I2C',
+      'ESP-NOW',
+      'Electrical Wiring',
+      'Circuit & Wiring Schematics'
+    ]
+  },
+  {
+    title: 'Industrial Automation',
+    icon: '⚙',
+    description: 'Dasar pemrograman PLC, instrumentasi, sistem kendali, dan pengujian fungsional.',
+    skills: [
+      'Omron PLC',
+      'CX-Programmer',
+      'PLC Fundamentals',
+      // 'Basic PLC I/O',
+    ]
+  },
+  {
+    title: 'UI/UX & Product Design',
+    icon: '✎',
+    description: 'Perancangan antarmuka, prototyping, dan penerjemahan kebutuhan pengguna menjadi rancangan produk.',
+    skills: [
+      'Figma',
+      'UI/UX Prototyping',
+      'Workflow Design',
+      'User Requirements Analysis',
+      'Product Requirements'
+    ]
+  },
+  {
+    title: 'Professional Skills',
+    icon: '↗',
+    description: 'Kemampuan profesional dalam menyelesaikan masalah dan bekerja secara kolaboratif.',
+    skills: [
+      'Problem Solving',
+      'Analytical Thinking',
+      'Critical Thinking',
+      'Teamwork',
+      'Communication',
+      'Adaptability',
+      'Time Management',
+      'Leadership',
+      'Technical Presentation'
+    ]
+  }
+],
 
   projects: [
     {
@@ -95,6 +182,72 @@ window.portfolioData = {
         { src: 'assets/images/agavi-client.webp', caption: '03 / Client — Checklist, revisi dokumen, dan pemantauan progres pendampingan' }
       ],
       theme: 'green'
+    },
+
+        {
+      id: 'smart-wheel',
+      title: 'SMART-WHEEL',
+      subtitle: 'Kursi Roda Mini dengan Klasifikasi Permukaan Jalan',
+      category: 'Edge AI · IoT',
+      status: 'Prototype',
+      projectType: 'Proyek Akhir IoT & Machine Learning',
+      teamSize: 14,
+      year: '2026',
+      role: 'Tim Software & Machine Learning · Penyusun Laporan',
+      description: 'Prototipe kursi roda mini yang mengenali permukaan jalan (normal, bergelombang, berlubang) dengan Random Forest di ESP32-S3, lalu membatasi kecepatan motor secara adaptif. Data sensor berasal dari sensor jarak ToF, MPU6050, dan encoder; pemantauan lewat web dashboard.',
+      contributions: [
+        'Bagian dari tim software dan tim machine learning.',
+        'Ikut menyusun laporan proyek.'
+      ],
+      highlights: [
+        'Random Forest (30 pohon, 5 fitur) berjalan lokal di ESP32-S3, inferensi < 0,05 ms.',
+        'Macro F1 0,980 pada 840 data uji (model C++); 0,965 pada uji lintas kecepatan.',
+        'Batas PWM adaptif 185 / 130 / 90 dengan hysteresis dan smooth ramping.',
+        'Remote ESP-NOW dengan rem darurat, serta dashboard Firebase dan MQTT.',
+        'Prototipe skala meja, belum diuji pada pengguna manusia.'
+      ],
+      technologies: ['Python', 'C++', 'Random Forest', 'ESP32-S3', 'MQTT', 'Firebase'],
+      github: null,
+      demo: null,
+      image: 'assets/images/Kursi Roda.jpeg',
+      imageAlt: 'Desain CAD prototipe kursi roda mini SMART-WHEEL',
+      gallery: [
+        { src: 'assets/images/3D Model.jpeg', caption: 'Desain CAD prototipe kursi roda mini' },
+        { src: 'assets/images/Kursi Roda.jpeg', caption: 'Kursi Roda dan Remote' },
+        { src: 'assets/images/Wiring Kursi roda.png', caption: 'Wiring Kursi Roda' },
+        { src: 'assets/images/Wiring Remote.png', caption: 'Wiring Remote' }
+      ],
+      theme: 'blue'
+    },
+
+    {
+      id: 'robot-pemadam-api',
+      title: 'Robot Line Follower Pemadam Api',
+      subtitle: 'Rancangan Robot Berbasis ESP32',
+      category: 'Robotics · Embedded Systems',
+      status: 'Design Stage',
+      projectType: 'Tugas Robotika · Kelompok 3A',
+      teamSize: 5,
+      year: '2026',
+      role: 'Mendesain 3D Chasis Robot, Wiring, Membuat Program IoT',
+      description: 'Rancangan robot yang mengikuti garis menuju titik api lalu memadamkannya dengan kipas. Api dideteksi lewat kamera laptop, misi dikirim ke ESP32 melalui MQTT, dan navigasi memakai sensor lokal.',
+      contributions: ['Anggota tim perancang (Kelompok 3A).'],
+      highlights: [
+        'Tiga sensor garis TCRT5000 dan dua flame sensor.',
+        'Komunikasi laptop dan ESP32 lewat MQTT, dengan heartbeat untuk menghentikan robot saat koneksi hilang.',
+        'Desain chassis 132 × 88 × 4 mm.',
+        'Estimasi komponen Rp285.060.',
+      ],
+      technologies: ['ESP32', 'MQTT', 'Computer Vision', 'CAD'],
+      github: null,
+      demo: null,
+      image: 'assets/images/Robot Line.jpeg',
+      imageAlt: 'Model 3D robot line follower pemadam api',
+      gallery: [
+        { src: 'assets/images/Robot Line.jpeg', caption: 'Robot Line Pemadam Api' },
+        { src: 'assets/images/Wiring Line Follower.jpeg', caption: 'Wiring diagram'},
+      ],
+      theme: 'amber'
     },
     {
       id: 'segmentasi-umkm',
@@ -427,8 +580,9 @@ window.portfolioData = {
 
 
   certifications: [
-    { title: 'Overview of AI', issuer: 'HUAWEI ICE ACADEMY', year: null, credentialUrl: null },
-    { title: 'Data Classification and Summarization Using IBM Granite', issuer: null, year: null, credentialUrl: null },
-    { title: 'Classifying Data Using IBM Granite', issuer: null, year: null, credentialUrl: null }
+    { title: 'Overview of AI', issuer: 'HUAWEI ICE ACADEMY', year: '2026', credentialUrl: null },
+    { title: 'Data Classification and Summarization Using IBM Granite', issuer: 'IBM Granite', year: '2025', credentialUrl: null },
+    { title: 'Classifying Data Using IBM Granite', issuer: 'IBM Granite', year: '2025', credentialUrl: null },
+    { title: 'Belajar Machine Learning Pemula', issuer: 'Dicoding', year: '2026', credentialUrl: null }
   ]
 };
